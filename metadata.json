@@ -1,0 +1,6 @@
+{
+  "name": "LAST DISTRICT",
+  "description": "A colorful futuristic 3D multiplayer hero shooter featuring 3v3 Team Battle, Zombies survival, eight original heroes, six playable arenas, private WebSocket rooms, and persistent progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

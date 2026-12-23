@@ -1,0 +1,10 @@
+{
+  "name": "LAST DISTRICT",
+  "short_name": "LAST DISTRICT",
+  "description": "Futuristic 3D multiplayer hero shooter.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#070B14",
+  "theme_color": "#070B14"
+}
